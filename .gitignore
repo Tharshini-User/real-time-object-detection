@@ -1,0 +1,50 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Generated output videos
+outputs/
+
+# Sample video datasets
+sample_videos/
+
+# YOLO model weights
+*.pt
+
+# Temporary files
+*.tmp
+*.log
+temp/
+tmp/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python testing cache
+.pytest_cache/
+.coverage
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# YOLO generated prediction outputs
+runs/
