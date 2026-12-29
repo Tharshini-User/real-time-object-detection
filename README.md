@@ -239,6 +239,22 @@ The system generates the following outputs:
 - Interactive charts and traffic insights.
 - CSV analytics report.
 
+
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Traffic Overview
+![Traffic Overview](screenshots/traffic_overview.png)
+
+### Vehicle Analytics
+![Vehicle Analytics](screenshots/vehicle_analytics.png)
+
+### Processed Traffic Video
+![Processed Video](screenshots/processed_video.png)
+
+
 ## Current Limitations
 
 - Vehicle counts depend on detection quality and tracking-ID consistency.
